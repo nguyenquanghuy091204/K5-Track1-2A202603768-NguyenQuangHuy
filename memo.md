@@ -1,6 +1,8 @@
 # Teardown · [Duolingo]
 
-Họ tên: Nguyễn Quang Huy · Mã học viên: 2A202603768 · Vì sao chọn sản phẩm này: Duolingo là ứng dụng học ngoại ngữ phổ biến hàng đầu, tích hợp sâu cả AI tự xây lẫn model nền bên ngoài vào trải nghiệm học. Đây là trường hợp điển hình để kiểm chứng xem thói quen học hằng ngày, gamification và dữ liệu người học có đủ giữ chân khách khi các chatbot AI ngày càng giỏi dạy ngoại ngữ hay không.
+- Họ tên: Nguyễn Quang Huy 
+- Mã học viên: 2A202603768
+- Vì sao chọn sản phẩm này: Duolingo là ứng dụng học ngoại ngữ phổ biến hàng đầu, tích hợp sâu cả AI tự xây lẫn model nền bên ngoài vào trải nghiệm học. Đây là trường hợp điển hình để kiểm chứng xem thói quen học hằng ngày, gamification và dữ liệu người học có đủ giữ chân khách khi các chatbot AI ngày càng giỏi dạy ngoại ngữ hay không.
 
 ## §1. Timeline
 
