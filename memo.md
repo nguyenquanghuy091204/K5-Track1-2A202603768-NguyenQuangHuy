@@ -71,7 +71,7 @@ Họ tên: Nguyễn Quang Huy · Mã học viên: 2A202603768 · Vì sao chọn 
 
 ## §5. AI log
 
-| Việc | AI hay tôi? | Kiểm lại thế nào |
+| Việc | Ai làm | Kiểm lại thế nào |
 | :--- | :--- | :--- |
 | Chọn sản phẩm Duolingo và đối chiếu 3 tiêu chí đề bài | Tôi | Tự kiểm tra Duolingo không thuộc hãng model nền, có đủ nguồn công khai và trải nghiệm thực tế. |
 | Tìm và tổng hợp 4 nước đi lớn + link nguồn cho `§1. Timeline` | AI | Mở trực tiếp cả 4 link gốc trên trình duyệt để xác nhận mốc thời gian và nội dung thật. |
