@@ -1,4 +1,4 @@
-# Teardown · [Duolingo]
+# Teardown · Duolingo
 
 - Họ tên: Nguyễn Quang Huy 
 - Mã học viên: 2A202603768
