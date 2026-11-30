@@ -18,7 +18,7 @@ Họ tên: Nguyễn Quang Huy · Mã học viên: 2A202603768 · Vì sao chọn 
 
 **Cách cũ người dùng từng làm:**
 - Đăng ký lớp học ngoại ngữ tại trung tâm hoặc thuê gia sư 1-1 theo lịch cố định (học phí cao và tốn thời gian di chuyển).
-- Tự học qua sách giáo trình, xem video YouTube - nhưng phải tự soạn kế hoạch học nên rất dễ nản và bỏ dở sau 1-2 tuần *(giả định từ hành vi tự học phổ biến)*.
+- Tự học qua sách giáo trình, xem video YouTube - nhưng phải tự soạn kế hoạch học nên rất dễ nản và bỏ dở sau 1-2 tuần (giả định từ hành vi tự học phổ biến).
 
 ### Bốn lực
 
@@ -44,7 +44,7 @@ Họ tên: Nguyễn Quang Huy · Mã học viên: 2A202603768 · Vì sao chọn 
 | **Dữ liệu riêng của khách** | Có | Lịch sử hàng tỷ lượt trả lời đúng/sai và mức độ quên từ của từng người dùng nuôi *Birdbrain* ([Duolingo Blog](https://blog.duolingo.com/learning-how-to-help-you-learn-introducing-birdbrain/)). | **Bền**: Model nền không sở hữu dữ liệu chi tiết từng lỗi sai và tiến độ học kéo dài nhiều tháng của từng người dùng. |
 | **Cách đánh giá chất lượng** | Có | Đội ngũ chuyên gia ngôn ngữ và khoa học học tập thiết kế, kiểm duyệt khóa học theo chuẩn **CEFR** ([Duolingo Blog](https://blog.duolingo.com/how-are-duolingo-courses-evolving/)). | **Bền**: Model sinh bài học nhanh nhưng cần chuẩn sư phạm CEFR và kiểm chứng học thuật để bảo đảm người học tiến bộ thật. |
 | **Kênh và lòng tin** | Có | Thương hiệu cú xanh Duo viral mạnh, lượng người dùng tự nhiên lớn với hơn 200 khóa học toàn cầu ([Duolingo IR](https://investors.duolingo.com/news-releases/news-release-details/duolingo-launches-148-new-language-courses)). | **Bền**: Thói quen tìm đến thương hiệu và cộng đồng người học được tích lũy nhiều năm, không tự mất khi model mới ra mắt. |
-| **Phụ thuộc model** | Thấp-vừa | Các tính năng Max gọi API LLM có thể đổi sang model hãng khác; lõi học tập và cá nhân hóa chạy nội bộ. | Chỉ báo rủi ro kỹ thuật: ít bị khóa chặt vào một hãng model duy nhất |
+| **Phụ thuộc model** | Thấp-vừa (giả định) | Các tính năng Max gọi API LLM có thể đổi sang model hãng khác; lõi học tập và cá nhân hóa chạy nội bộ. | Chỉ báo rủi ro kỹ thuật: ít bị khóa chặt vào một hãng model duy nhất |
 
 - **Nối với Bước 2:** Lớp **Quy trình** (bài học ngắn + Streak) và **Dữ liệu riêng** (*Birdbrain*) giúp người dùng hoàn thành JTBD 10-15 phút/ngày tốt hơn mà không nản; lớp **Quy trình** ghép với **Kênh và lòng tin** tạo lực giữ mạnh nhất.
 
